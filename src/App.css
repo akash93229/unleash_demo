@@ -1,0 +1,64 @@
+@import "tailwindcss";
+.app {
+  min-height: 100vh;
+  padding: 2rem;
+  transition: all 0.3s ease;
+}
+
+.app.light {
+  background: #f5f5f5;
+  color: #333;
+}
+
+.app.dark {
+  background: #1a1a1a;
+  color: #f5f5f5;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.user-context {
+  max-width: 400px;
+  margin: 0 auto 2rem;
+}
+
+.user-context input {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.5rem;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.feature-card {
+  padding: 1.5rem;
+  border-radius: 8px;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.app.dark .feature-card {
+  background: #2a2a2a;
+}
+
+.flag-status {
+  margin-top: 3rem;
+  padding: 1.5rem;
+  background: #e3f2fd;
+  border-radius: 8px;
+}
+
+.app.dark .flag-status {
+  background: #263238;
+}
